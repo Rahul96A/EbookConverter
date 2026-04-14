@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>12</LangVersion>
+    <RootNamespace>EbookConverter</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- WebView2 for hosting React UI inside WPF -->
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.2535.41" />
+
+    <!-- ASP.NET Core embedded server -->
+    <PackageReference Include="Microsoft.AspNetCore.App" Version="8.0.0" IsImplicitlyDefined="false" />
+
+    <!-- EPUB parsing: VersOne.Epub is a modern, maintained EPUB reader -->
+    <PackageReference Include="VersOne.Epub" Version="3.3.2" />
+
+    <!-- PDF generation from HTML using PdfSharpCore + HtmlRenderer -->
+    <PackageReference Include="PdfSharpCore" Version="1.3.65" />
+    <PackageReference Include="HtmlRenderer.PdfSharp" Version="1.5.1-beta1" />
+
+    <!-- Fallback / additional HTML-to-PDF via PuppeteerSharp (headless Chromium) -->
+    <PackageReference Include="PuppeteerSharp" Version="19.0.2" />
+  </ItemGroup>
+
+</Project>
