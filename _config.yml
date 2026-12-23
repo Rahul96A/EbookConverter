@@ -1,0 +1,5 @@
+title: "EbookConverter"
+exclude:
+  - ".gitignore"
+  - "README.md"
+  - "src"
